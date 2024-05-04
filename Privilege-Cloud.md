@@ -1,1 +1,0 @@
-CyberArk Privilege Cloud
